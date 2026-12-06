@@ -1,5 +1,6 @@
 # CareerBridge — Capstone Frontend
-
+- by Shekhar Suman 
+(2501060038)
 **Connecting Talent with Opportunity**
 
 **Live demo:** https://career-bridge-peach.vercel.app/
