@@ -4,6 +4,7 @@
 **Connecting Talent with Opportunity**
 
 **Live demo:** https://career-bridge-peach.vercel.app/
+backend api : https://libratrack-jzk8.onrender.com/api/health
 
 A premium, fully responsive React frontend for a modern job & internship portal. It delivers complete public, authentication, student, recruiter, and administrator experiences with realistic demo data, dashboard analytics, and polished UI flows.
 
