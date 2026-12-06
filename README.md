@@ -2,7 +2,7 @@
 
 **Connecting Talent with Opportunity**
 
-**Live demo:** https://web-dev-3-capstone-jade.vercel.app/
+**Live demo:** https://web-dev-3-capstone-jade.vercel.app](https://career-bridge-peach.vercel.app/
 
 A premium, fully responsive React frontend for a modern job & internship portal. It delivers complete public, authentication, student, recruiter, and administrator experiences with realistic demo data, dashboard analytics, and polished UI flows.
 
